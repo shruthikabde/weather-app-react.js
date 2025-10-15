@@ -1,0 +1,28 @@
+ul{
+     text-decoration: none;
+     border: 1px solid black;
+     height: 100px;
+     width: 100%;
+     padding-top: 30px;
+     align-items: center;
+     text-align: center;
+     background-color: burlywood;
+}
+ul li{
+     text-decoration: none;
+     display: inline;
+     flex-direction: row;
+     padding-left: 80px;
+     font-size: 20px;
+     list-style-type: none;
+}
+
+ul li a{
+     text-decoration: none;
+     font-size: 30px;
+     color: darkmagenta;
+     
+}
+a:hover{
+     color: darkgreen;
+}

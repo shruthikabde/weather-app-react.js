@@ -1,0 +1,53 @@
+.card{
+     text-align: center;
+     height: 550px;
+     width: 300px;
+     border: 2px solid black;
+     /* border-radius: 20px; */
+     /* padding: 20px; */
+     overflow: hidden;
+     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+     
+
+}
+.Card img{
+     height:250px;
+     width: 100%;
+     object-fit: cover;
+    
+}
+.cardcomp{
+     /* display: inline; */
+     display: flex;
+     justify-content: center;
+     text-align: center;
+     margin: 40px;
+     gap: 30px;
+     flex-wrap: wrap;
+     align-items: center;
+     /* background-color: rgb(238, 200, 238); */
+
+
+}
+
+
+
+.heading{
+     text-align: center;
+}
+
+.btn{
+     background-color: rgb(77, 211, 77);
+     width: 100px;
+     align-items: center;
+     justify-content: center;
+     text-align: center;
+     
+
+     
+    
+}
+.btn:hover{
+     background-color: skyblue;
+}
+

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+     <meta charset="UTF-8" />
+     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+     <title>My Portfolio</title>
+
+     <!-- Bootstrap CSS -->
+     <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" />
+
+     <!-- Custom CSS -->
+     <link rel="stylesheet" href="css/portfolio.css" />
+</head>
+
+<body>
+
+     <!-- Navigation -->
+     <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+          <a class="navbar-brand" href="#">My Portfolio</a>
+          <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav">
+               <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarNav">
+               <ul class="navbar-nav ml-auto">
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+               </ul>
+          </div>
+     </nav>
+
+     <!-- About Section -->
+     <section id="about" class="container mt-5">
+          <h2>About Me</h2>
+          <p>Hello! I'm a passionate web developer skilled in HTML, CSS, JavaScript, and modern frameworks. Welcome to
+               my portfolio!</p>
+     </section>
+
+     <!-- Projects Section -->
+     <section id="projects" class="container mt-5">
+          <h2>Projects</h2>
+          <div class="row">
+               <div class="col-md-4 mb-4">
+                    <div class="card">
+                         <img src="images/project1.jpg" class="card-img-top" alt="E-Commerce Website">
+                         <div class="card-body">
+                              <h5 class="card-title">E-Commerce Website</h5>
+                              <p class="card-text">A full-featured shopping site using HTML, CSS, Bootstrap, and
+                                   JavaScript.</p>
+                         </div>
+                    </div>
+               </div>
+
+               <div class="col-md-4 mb-4">
+                    <div class="card">
+                         <img src="images/project2.jpg" class="card-img-top" alt="Portfolio Website">
+                         <div class="card-body">
+                              <h5 class="card-title">Portfolio Website</h5>
+                              <p class="card-text">A clean, responsive portfolio showcasing skills and projects.</p>
+                         </div>
+                    </div>
+               </div>
+
+               <div class="col-md-4 mb-4">
+                    <div class="card">
+                         <img src="images/project3.jpg" class="card-img-top" alt="Weather App">
+                         <div class="card-body">
+                              <h5 class="card-title">Weather App</h5>
+                              <p class="card-text">A weather forecasting app using an API and JavaScript fetch method.
+                              </p>
+                         </div>
+                    </div>
+               </div>
+          </div>
+     </section>
+
+     <!-- Contact Section -->
+     <section id="contact" class="container mt-5 mb-5">
+          <h2>Contact Me</h2>
+          <form id="contactForm">
+               <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" class="form-control" id="name" required />
+               </div>
+               <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" class="form-control" id="email" required />
+               </div>
+               <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea class="form-control" id="message" rows="3" required></textarea>
+               </div>
+               <button type="submit" class="btn btn-primary">Send</button>
+          </form>
+     </section>
+
+     <!-- Footer -->
+     <footer class="text-center bg-dark text-white py-3">
+          <h5>Connect with me</h5>
+          <a href="https://github.com/yourusername" class="text-white mx-2" target="_blank">GitHub</a>
+          <a href="https://linkedin.com/in/yourusername" class="text-white mx-2" target="_blank">LinkedIn</a>
+          <p class="mb-0 mt-2">&copy; 2025 gnaneshwari</p>
+     </footer>
+
+     <!-- JS Links -->
+     <script src="https://code.jquery.com/jquery-3.5.1.min.js"></script>
+     <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+     <script src="js/portfolio.js"></script>
+</body>
+
+</html>
